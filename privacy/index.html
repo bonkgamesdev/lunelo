@@ -128,24 +128,24 @@
   </ul>
 
   <h2>💳 Kjøp og betalinger</h2>
-  <p>Innkjøp behandles av <strong>Google Play</strong>. Kortnummer håndteres av Google Play. For premium behandler <strong>RevenueCat</strong> en anonym bruker-ID og kjøpsopplysninger, slik at kjøpet kan gjenkjennes på enheten. Kjøpssiden er beskyttet av en foreldresjekk.</p>
+  <p>Innkjøp og kortnummer håndteres av <strong>Google Play</strong>. Ved hver appstart på Android konfigureres <strong>RevenueCat</strong>, og appen henter kjøpsstatus. Det skjer også når du bare bruker gratis spill. RevenueCat behandler en appbruker-ID og opplysninger som trengs for kjøpsstatussjekken. Dette brukes til å kontrollere om premium er låst opp. Kjøpssiden er beskyttet av en foreldresjekk.</p>
 
   <h2>🌐 Nettverkstilgang <span class="badge no">Begrenset</span></h2>
   <p>Appen bruker internett til:</p>
   <ul>
-    <li>Kjøpsverifisering hos Google Play og RevenueCat, med anonym bruker-ID og kjøpsopplysninger</li>
+    <li>Oppstart av RevenueCat og henting av kjøpsstatus ved hver appstart på Android, også for gratisbrukere. Dette omfatter en appbruker-ID og opplysninger som trengs for statuskontrollen</li>
     <li>Nedlasting av oppdateringer gjennom Google Play</li>
   </ul>
   <p>Spillinnholdet ligger i appen. Kjøp, kjøpskontroll og gjenoppretting bruker nett. Enhetens talesyntese kan kreve talepakker eller nett.</p>
 
-  <h2>📊 Analytics og sporing <span class="badge">Ingen</span></h2>
-  <p>Vi bruker ingen annonse-, analyse- eller profileringssporing. RevenueCat behandler en anonym bruker-ID og kjøpsopplysninger kun for premium, ikke for reklame.</p>
+  <h2>📊 Annonser og spillanalyse <span class="badge">Ingen</span></h2>
+  <p>Appen har ingen annonse-SDK eller produktanalyse av spillingen. RevenueCat kjører ved appstart for alle brukere, inkludert gratisbrukere, og henter kjøpsstatus med en appbruker-ID. At spill er gratis, betyr derfor ikke at appen aldri kontakter en ekstern tjeneste. Data brukes til kjøpsstatus og premium, ikke til reklame.</p>
 
   <h2>🔒 Sikkerhet</h2>
-  <p>Kallenavn, alder, fremgang, innstillinger og klistremerker lagres lokalt på enheten ved hjelp av AsyncStorage. Kjøpsopplysningene over behandles av Google Play og RevenueCat. Foreldrefunksjoner (innstillinger, personvernerklæring) er beskyttet av en foreldresjekk. Vi anbefaler å bruke enhetens egne låseskjerm-funksjoner for ytterligere beskyttelse.</p>
+  <p>Kallenavn, alder, fremgang, innstillinger og klistremerker lagres lokalt på enheten ved hjelp av AsyncStorage. RevenueCat henter kjøpsstatus ved appstart også for gratisbrukere; kjøpsopplysninger behandles av Google Play og RevenueCat. Foreldrefunksjoner (innstillinger, personvernerklæring) er beskyttet av en foreldresjekk. Vi anbefaler å bruke enhetens egne låseskjerm-funksjoner for ytterligere beskyttelse.</p>
 
   <h2>🌍 Internasjonale brukere</h2>
-  <p>Lunelo kan spilles på seks språk: norsk, engelsk, tysk, svensk, dansk og spansk. Innspilt stemme er på norsk. De andre språkene leses opp med telefonens talesyntese. De samme reglene gjelder uansett land: kallenavn, alder, fremgang, innstillinger og klistremerker lagres lokalt av appen. Premium bruker anonym bruker-ID og kjøpsopplysninger hos Google Play og RevenueCat.</p>
+  <p>Lunelo kan spilles på seks språk: norsk, engelsk, tysk, svensk, dansk og spansk. Innspilt stemme er på norsk. De andre språkene leses opp med telefonens talesyntese. De samme reglene gjelder uansett land: kallenavn, alder, fremgang, innstillinger og klistremerker lagres lokalt av appen. RevenueCat henter kjøpsstatus også for gratisbrukere ved appstart på Android, med en appbruker-ID og opplysninger som trengs for statuskontrollen.</p>
 
   <h2>🔄 Endringer i personvernerklæringen</h2>
   <p>Hvis vi gjør vesentlige endringer i denne erklæringen, vil vi oppdatere datoen øverst på denne siden og varsle brukere via appoppdateringen.</p>
@@ -160,7 +160,7 @@
   <hr style="margin-top:48px; border:none; border-top:1px solid #e9ecef;">
 
   <h2>English summary</h2>
-  <p>Lunelo does not require an account or email address and has no ads. The app stores the child's nickname, age, progress, settings and stickers locally. Android may back up and restore this data if device backup is enabled. Premium purchases go through Google Play. RevenueCat processes an anonymous user ID and purchase information so the purchase can be recognized. Purchases and restoration need a network connection; device text-to-speech may need downloaded voices or a network connection. Uninstalling removes the app's local copy, while purchase records and possible device backups are handled separately. A parent can email bonkgamesdev@gmail.com to request deletion of the anonymous purchase log. Deletion guidance: https://bonkgamesdev.github.io/lunelo/privacy/#sletting.</p>
+  <p>Lunelo does not require an account or email address and has no ads. The app stores the child's nickname, age, progress, settings and stickers locally. Android may back up and restore this data if device backup is enabled. Purchases go through Google Play. At every Android app startup, the app configures RevenueCat and requests customer purchase status, including for people who only use free games. RevenueCat processes an app user ID and the information needed for that status check to determine premium access. Purchases and restoration need a network connection; device text-to-speech may need downloaded voices or a network connection. Uninstalling removes the app's local copy, while purchase records and possible device backups are handled separately. A parent can email bonkgamesdev@gmail.com to request deletion of the anonymous purchase log. Deletion guidance: https://bonkgamesdev.github.io/lunelo/privacy/#sletting.</p>
 
   <footer>
     <p>&copy; 2026 Bonkgames. Alle rettigheter reservert.</p>
